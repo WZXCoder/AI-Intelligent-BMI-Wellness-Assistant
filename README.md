@@ -131,8 +131,10 @@ $$
 
 **BMR (Mifflin-St Jeor 方程)**
 
-- 男性：$$BMR = 10 \times 体重 + 6.25 \times 身高 - 5 \times 年龄 + 5$$
-- 女性：$$BMR = 10 \times 体重 + 6.25 \times 身高 - 5 \times 年龄 - 161$$
+- 男性：
+$$BMR = 10 \times weight + 6.25 \times height - 5 \times age + 5$$
+- 女性：
+$$BMR = 10 \times weight + 6.25 \times height - 5 \times age - 161$$
 
 **TDEE**
 
